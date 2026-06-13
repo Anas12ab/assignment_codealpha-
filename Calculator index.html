@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>calculator</title>
+        <style>
+    body{
+        text-align: center;
+        margin-top: 100px;
+        background-color: gray;
+        background: linear-gradient(to right, #141e30, #243b55);
+    }
+    #display{
+        width: 200px;
+        height: 40px;
+        font-size: 20px;
+        background-color: white;
+        color: black;
+    }
+    button{
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        background-color: rgb(189, 17, 89);
+        color: white;
+        border: none;
+        box-shadow: 0px 4px 8px rgba(0, 0,0,0.3);
+    }
+        button:hover{
+            background-color: blue;
+        }
+</style>
+    </head>
+    <body>
+        <input type="text" id="display"readonly>
+        <br><br>
+<button onclick="append('1')">1</button>
+<button onclick="append('2')">2</button>
+<button onclick="append('3')">3</button>
+<button onclick="clearDisplay()">C</button>
+
+<br><br/>
+<button onclick="append('4')">4</button>
+<button onclick="append('5')">5</button>
+<button onclick="append('6')">6</button>
+<button onclick="append('-')">-</button>
+
+<br><br/>
+<button onclick="append('7')">7</button>
+<button onclick="append('8')">8</button>
+<button onclick="append('9')">9</button>
+<button onclick="append('+')">+</button>
+<br><br/>
+<button onclick="append('0')">0</button>
+<button onclick="append('/')">/</button>
+<button onclick="append('*')">*</button>
+<button onclick="calculate()">=</button>
+
+ <script>
+
+    function calculate(){
+    let result = 
+    eval(document.getElementById("display").value);
+
+    document.getElementById("display").value = result;
+}
+    function append(value){
+        document.getElementById("display").value += value;
+    }
+     function clearDisplay(){
+        document.getElementById("display").value="";
+    }
+</script>
+    </body>
+</html>

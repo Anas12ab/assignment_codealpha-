@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="stlye.css">
+</head>
+
+<style>
+    body{
+        font-family: Arial;
+        margin: 0;
+        background: #f4f4f4;
+    }
+    header{
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 40px;
+    }
+    section{
+        background: white;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+    section:hover{
+        transform: scale(1.02);
+        transition: 0.3s;
+    }
+    nav{
+        background: black;
+        text-align: center;
+        padding: 15px;
+    }
+    nav a{
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    @media(max-width:768px){
+        header{
+            padding: 40px;
+            background: linear-gradient(135deg,#222,#555);
+            color: white;
+            text-align: center;
+        }
+        section{
+            margin: 10px;
+        }
+    }
+</style>
+
+<body>
+
+    <header>
+        <h1> Anas Naeem</h1>
+        <p>BSCS Student | Frontend Developer</p>
+    </header>
+    <section id="About">
+        <h2> about Me</h2>
+        <p> I am a BSCS Student learning web Development.</p>
+    </section>
+    <section id="Skills">
+        <h2>Skills</h2>
+        <p> HTML, CSS, JavaScript</p>
+    </section>
+    <section id="project">
+        <h2> project</h2>
+        <p> Calculator App</p>
+    </section>
+    <section id="Resume">
+        <h2>Resume</h2>
+        <p> My Resume Available</p>
+    </section>
+    <section id="Contact">
+        <h2>Contact</h2>
+        <a href="Resume.pdf"download>download Resume</a>
+        <p> Email :anas9465@gmail.com</p>
+    </section>
+ <nav>
+        <a href="#About">about</a>
+        <a href="#skills">Skills</a>
+        <a href="#Project">Project</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+</body>
+</html>

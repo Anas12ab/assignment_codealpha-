@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f4f4;
+        text-align: center;
+    }
+    h1{
+        margin-top: 20px;
+    }
+    .Gallery{
+        display: flex;
+        flex-wrap: wrap;
+     justify-content: center;
+     gap: 15px;
+     padding: 20px;   
+    }
+    .Gallery img{
+        width: 250px;
+        height: 180px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .Gallery img:hover{
+        transform: scale(1.1);
+    }
+    #lightbox{
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0 ,0.8);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img{
+        width: 70%;
+        max-width: 700px;
+    }
+</style>
+<body>
+    <h1> My Image Gallery</h1>
+    <div class="Gallery">
+    <img src="image 1.jfif" alt="image 1">
+    <img src="image 2.jfif" alt="image 2">
+    <img src="image 3.jfif" alt="image 3">
+        <img src="image 4.jfif" alt="image 4">
+            <img src="image 5.jfif" alt="image 5">
+                <img src="image 6.jfif" alt="image 6">
+                    <img src="image 7.jfif" alt="image 7">
+    </div>
+
+    <div id="lightbox">
+        <img id="lightbox-img">
+    </div>
+    <script src="script.js"></script>
+    <script>
+
+        let images =
+        document.querySelectorAll(".Gallery img");
+        let lightbox =
+        document .getElementById("lightbox");
+        let lightboximg =
+        document.getElementById("lightbox-img");
+        images.forEach(img => {
+            img.addEventListener("click",() =>{
+                lightbox.style.display ="flex";
+                lightboximg.src=img.src;
+            });
+            
+        });
+          lightbox.addEventListener("click",() =>{
+            lightbox.style.display ="none";
+          });
+    </script>
+    </body>
+</html>
